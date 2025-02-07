@@ -1,0 +1,48 @@
+{
+    "name": "@kennedy-osaze/eslint-config",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "Shared Eslint configuration for Typescript Projects",
+    "keywords": [
+        "config",
+        "eslint",
+        "typescript"
+    ],
+    "license": "MIT",
+    "author": {
+        "name": "Kennedy Osaze",
+        "email": "me.osaze@gmail.com"
+    },
+    "main": "index.mjs",
+    "publishConfig": {
+        "access": "public"
+    },
+    "dependencies": {
+        "@eslint/js": "^9.19.0",
+        "eslint-config-prettier": "^10.0.1",
+        "eslint-import-resolver-typescript": "^3.7.0",
+        "eslint-plugin-import-x": "^4.6.1",
+        "eslint-plugin-promise": "^7.2.1",
+        "eslint-plugin-security": "^3.0.1",
+        "eslint-plugin-sonarjs": "^3.0.1",
+        "globals": "^15.14.0",
+        "typescript-eslint": "^8.23.0"
+    },
+    "devDependencies": {
+        "eslint": "^9.19.0",
+        "typescript": "^5.7.3"
+    },
+    "peerDependencies": {
+        "eslint": "^9",
+        "typescript": "^5"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/kennedy-osaze/eslint-config.git"
+    },
+    "bugs": {
+        "url": "https://github.com/kennedy-osaze/eslint-config/issues"
+    },
+    "homepage": "https://github.com/kennedy-osaze/eslint-config#readme",
+    "packageManager": "pnpm@9.15.4"
+}
