@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "target": "es2023",
+        "jsx": "preserve",
+        "noEmit": true,
+        "types": []
+    },
+    "include": ["src", "*.ts"]
+}

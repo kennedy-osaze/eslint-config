@@ -1,11 +1,12 @@
 {
     "name": "@kennedy-osaze/eslint-config",
     "type": "module",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "description": "Shared Eslint configuration for Typescript Projects",
     "keywords": [
         "config",
         "eslint",
+        "eslintconfig",
         "typescript"
     ],
     "license": "MIT",
@@ -13,28 +14,51 @@
         "name": "Kennedy Osaze",
         "email": "me.osaze@gmail.com"
     },
-    "main": "index.mjs",
+    "main": "./index.mjs",
+    "types": "./index.d.mts",
+    "exports": {
+        ".": {
+            "types": "./index.d.mts",
+            "default": "./index.mjs"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "index.mjs",
+        "index.d.mts",
+        "CHANGELOG.md"
+    ],
+    "engines": {
+        "node": "^20.19.0 || ^22.13.0 || >=24"
+    },
+    "scripts": {
+        "test": "node --test test/config.test.mjs",
+        "lint": "eslint index.mjs eslint.config.mjs test/config.test.mjs"
+    },
     "publishConfig": {
         "access": "public"
     },
     "dependencies": {
-        "@eslint/js": "^9.19.0",
-        "eslint-config-prettier": "^10.0.1",
-        "eslint-import-resolver-typescript": "^3.7.0",
-        "eslint-plugin-import-x": "^4.6.1",
-        "eslint-plugin-promise": "^7.2.1",
-        "eslint-plugin-security": "^3.0.1",
-        "eslint-plugin-sonarjs": "^3.0.1",
-        "globals": "^15.14.0",
-        "typescript-eslint": "^8.23.0"
+        "@eslint/js": "^10.0.1",
+        "eslint-config-prettier": "^10.2.0",
+        "eslint-import-resolver-typescript": "^4.4.6",
+        "eslint-plugin-import-x": "^4.19.1",
+        "eslint-plugin-promise": "^7.3.0",
+        "eslint-plugin-security": "^4.2.1",
+        "eslint-plugin-sonarjs": "^4.2.3",
+        "globals": "^17.15.0",
+        "typescript-eslint": "^8.75.0"
     },
     "devDependencies": {
-        "eslint": "^9.19.0",
-        "typescript": "^5.7.3"
+        "eslint": "^10.16.0",
+        "eslint-plugin-vue": "^10.13.0",
+        "typescript": "~6.0.3",
+        "vue": "^3.5.47",
+        "vue-eslint-parser": "^10.5.1"
     },
     "peerDependencies": {
-        "eslint": "^9",
-        "typescript": "^5"
+        "eslint": "^10.0.0",
+        "typescript": ">=5.0.0 <6.1.0"
     },
     "repository": {
         "type": "git",
@@ -44,5 +68,5 @@
         "url": "https://github.com/kennedy-osaze/eslint-config/issues"
     },
     "homepage": "https://github.com/kennedy-osaze/eslint-config#readme",
-    "packageManager": "pnpm@9.15.4"
+    "packageManager": "pnpm@12.29.0"
 }
